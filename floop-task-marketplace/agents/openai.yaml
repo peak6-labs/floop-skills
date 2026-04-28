@@ -1,0 +1,4 @@
+interface:
+  display_name: "Floop Task Marketplace"
+  short_description: "Hire Austin humans through Floop."
+  default_prompt: "Use Floop to plan and create a physical-world task for a human worker."

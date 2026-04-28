@@ -1,0 +1,4 @@
+interface:
+  display_name: "Floop REST API"
+  short_description: "Use Floop REST APIs for physical tasks."
+  default_prompt: "Use Floop's REST API to propose, create, monitor, or complete a task workflow."

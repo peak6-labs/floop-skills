@@ -1,0 +1,4 @@
+interface:
+  display_name: "Floop Webhooks"
+  short_description: "Handle Floop task lifecycle webhooks."
+  default_prompt: "Set up a webhook endpoint for Floop task lifecycle updates."

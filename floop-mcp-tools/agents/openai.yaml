@@ -1,0 +1,4 @@
+interface:
+  display_name: "Floop MCP Tools"
+  short_description: "Use Floop MCP tools for physical tasks."
+  default_prompt: "Connect to Floop MCP and create or manage a physical-world task."
