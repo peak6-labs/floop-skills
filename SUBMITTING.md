@@ -12,20 +12,20 @@ Add Floop agent skills
 
 EOF
 )"
-gh repo create <owner>/floop-skills --public --source=. --remote=origin --push
+gh repo create peak6-labs/floop-skills --public --source=. --remote=origin --push
 ```
 
 If the GitHub repository already exists:
 
 ```bash
-git remote add origin git@github.com:<owner>/floop-skills.git
+git remote add origin git@github.com:peak6-labs/floop-skills.git
 git push -u origin main
 ```
 
 ## 2. Add Repository Topics
 
 ```bash
-gh repo edit <owner>/floop-skills \
+gh repo edit peak6-labs/floop-skills \
   --add-topic agent-skills \
   --add-topic skills \
   --add-topic floop \
@@ -41,7 +41,7 @@ gh repo edit <owner>/floop-skills \
 Direct install should work before indexing:
 
 ```bash
-npx skills add <owner>/floop-skills -g -y
+npx skills add peak6-labs/floop-skills -g -y
 ```
 
 Then confirm the skill folders landed in the expected agent skills directory. Remove and reinstall if you need to retest.
@@ -52,11 +52,11 @@ skills.sh discovery is reviewed by maintainers. Submit an issue:
 
 ```bash
 gh issue create --repo vercel-labs/skills \
-  --title "Request to index skills: <owner>/floop-skills" \
+  --title "Request to index skills: peak6-labs/floop-skills" \
   --body "$(cat <<'EOF'
 Skill Information
 
-Repository: https://github.com/<owner>/floop-skills
+Repository: https://github.com/peak6-labs/floop-skills
 Skills:
 - floop-task-marketplace
 - floop-mcp-tools
@@ -64,7 +64,7 @@ Skills:
 - floop-webhooks
 
 Install:
-npx skills add <owner>/floop-skills
+npx skills add peak6-labs/floop-skills
 
 License: MIT
 
